@@ -1,0 +1,23 @@
+{
+  "renderer": "glb-parts-v1",
+  "object": {
+    "id": "88976094-5a71-5eff-a1c4-ddbb79bc2106",
+    "repoType": "object-3d",
+    "revision": "6cd627396f87d7c91c5678890d363cc454d66af0",
+    "manifest": "https://raw.githubusercontent.com/swormald/aspectaris-3d-human-body/6cd627396f87d7c91c5678890d363cc454d66af0/manifest.json"
+  },
+  "shards": [
+    {
+      "id": "badaa52f-9f9e-5340-beb6-4438529efbcc",
+      "repoType": "db-shard",
+      "revision": "b1404e4dca46a87c48bba0668fe2efce12d05db0",
+      "manifest": "https://raw.githubusercontent.com/swormald/aspectaris-db-body-part-stats/b1404e4dca46a87c48bba0668fe2efce12d05db0/manifest.json"
+    }
+  ],
+  "viewer": {
+    "id": "3905030e-13c2-50de-843d-9dccf81d7249",
+    "repoType": "viewer-3d",
+    "revision": "9d92795aaf59635c08d3c818e9349aea6e431ef7",
+    "manifest": "https://raw.githubusercontent.com/swormald/aspectaris-viewer-3d-model/9d92795aaf59635c08d3c818e9349aea6e431ef7/manifest.json"
+  }
+}

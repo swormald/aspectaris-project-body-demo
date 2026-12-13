@@ -4,6 +4,6 @@
   "repoType": "project",
   "name": "Body stats demo",
   "entrypoints": {
-    "project": "project.json"
+    "project": "project/project.json"
   }
 }
