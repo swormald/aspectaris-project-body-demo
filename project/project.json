@@ -8,43 +8,22 @@
     "revision": "9d92795aaf59635c08d3c818e9349aea6e431ef7",
     "manifest": "https://raw.githubusercontent.com/swormald/aspectaris-viewer-3d-model/9d92795aaf59635c08d3c818e9349aea6e431ef7/manifest.json"
   },
-  "models": {
-    "schematic": {
-      "id": "88976094-5a71-5eff-a1c4-ddbb79bc2106",
-      "repoType": "object-3d",
-      "revision": "6cd627396f87d7c91c5678890d363cc454d66af0",
-      "manifest": "https://raw.githubusercontent.com/swormald/aspectaris-3d-human-body/6cd627396f87d7c91c5678890d363cc454d66af0/manifest.json",
-      "name": "Schematic body"
-    },
-    "full-body": {
-      "id": "d0496fa2-99a3-5235-840a-8d5760f5f064",
-      "repoType": "object-3d",
-      "manifest": "https://raw.githubusercontent.com/swormald/aspectaris-3d-human-body/6cd627396f87d7c91c5678890d363cc454d66af0/assets/full-body/manifest.json",
-      "revision": "6cd627396f87d7c91c5678890d363cc454d66af0",
-      "name": "Full human body (242 MB)"
-    }
+  "model": {
+    "id": "d0496fa2-99a3-5235-840a-8d5760f5f064",
+    "repoType": "object-3d",
+    "manifest": "https://raw.githubusercontent.com/swormald/aspectaris-3d-human-body/6cd627396f87d7c91c5678890d363cc454d66af0/assets/full-body/manifest.json",
+    "revision": "6cd627396f87d7c91c5678890d363cc454d66af0",
+    "name": "Full human body (242 MB)"
   },
-  "defaultModel": "schematic",
-  "shards": {
-    "stats": {
-      "id": "badaa52f-9f9e-5340-beb6-4438529efbcc",
-      "repoType": "db-shard",
-      "revision": "b1404e4dca46a87c48bba0668fe2efce12d05db0",
-      "manifest": "https://raw.githubusercontent.com/swormald/aspectaris-db-body-part-stats/b1404e4dca46a87c48bba0668fe2efce12d05db0/manifest.json",
-      "models": [
-        "schematic"
-      ]
-    }
-  },
+  "shards": {},
   "subprojects": [
     {
       "id": "40ff45f8-386a-59ec-b8e2-39e9cbc4763f",
       "repoType": "project",
-      "manifest": "https://raw.githubusercontent.com/swormald/aspectaris-project-heart/dd8266fa9188ad7ba0a55cae3babfa0c10faca67/manifest.json",
-      "revision": "dd8266fa9188ad7ba0a55cae3babfa0c10faca67",
+      "manifest": "https://raw.githubusercontent.com/swormald/aspectaris-project-heart/b27732931aca91ef624a9e8bd3520e1e8de08cbf/manifest.json",
+      "revision": "b27732931aca91ef624a9e8bd3520e1e8de08cbf",
       "name": "Open Heart Project",
       "from": {
-        "model": "full-body",
         "partId": "e80008e0-d331-5f3b-9e64-98a0c18b3b9c"
       }
     }
