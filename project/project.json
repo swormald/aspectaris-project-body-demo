@@ -27,5 +27,13 @@
         "partId": "e80008e0-d331-5f3b-9e64-98a0c18b3b9c"
       }
     }
+  ],
+  "parents": [
+    {
+      "id": "c261557c-23ba-5bc2-b53b-5e0701b76806",
+      "repoType": "project",
+      "manifest": "https://swormald.github.io/aspectaris-project-longevity-map/manifest.json",
+      "name": "Longevity Map"
+    }
   ]
 }
